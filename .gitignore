@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+.env
+*.env.local
+coverage/
+reports/
+allure-report/
+allure-results/
+logs/
+*.log
+.DS_Store
+packages/backend/prisma/dev.db
+packages/backend/prisma/dev.db-journal
+packages/frontend/dist/
+pacts/
