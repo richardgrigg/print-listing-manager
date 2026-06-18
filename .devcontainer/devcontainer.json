@@ -16,8 +16,7 @@
         "ms-python.vscode-pylance",
         "ms-python.black-formatter",
         "ms-toolsai.jupyter",
-        "esbenp.prettier-vscode",
-        "GitHub.copilot"
+        "esbenp.prettier-vscode"
       ],
       "settings": {
         "python.defaultInterpreterPath": "/usr/local/bin/python",
@@ -42,7 +41,7 @@
 
   "workspaceFolder": "/workspace",
 
-  "forwardPorts": [],
+  "forwardPorts": [5173, 3001],
 
   "remoteUser": "vscode"
 }
